@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.11.1",
-    "@lhci/cli": "^0.15.1",
+    "@lhci/cli": "^0.16.1",
     "@nuxt/eslint-config": "^1.13.0",
     "@nuxt/test-utils": "^4.0.0",
     "@playwright/test": "^1.48.0",
