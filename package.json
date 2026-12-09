@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.11.1",
-    "@lhci/cli": "^0.15.1",
+    "@lhci/cli": "^0.16.1",
     "@nuxt/eslint-config": "^1.13.0",
     "@nuxt/test-utils": "^4.0.0",
     "@playwright/test": "^1.48.0",
@@ -80,7 +80,7 @@
     "madge": "^7.0.0",
     "msw": "^2.12.10",
     "prettier": "^3.8.1",
-    "puppeteer": "^24.39.1",
+    "puppeteer": "^26.1.0",
     "vitest": "^4.0.18"
   }
 }
